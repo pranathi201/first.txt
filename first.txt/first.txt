@@ -1,2 +1,0 @@
-hello hi
-Today session is on Git and Git Hub by kaushik 
